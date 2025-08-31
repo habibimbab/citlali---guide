@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Citlali — Panduan Fanmade (Genshin Impact)</title>
+  <style>
+    :root{
+      --bg:#0b1220; --card:#111827; --muted:#7f8ea3; --text:#e8eef8; --accent:#43a8ff; --chip:#0e2430; --good:#7fe0ff;
+    }
+    *{box-sizing:border-box}
+    body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif; margin:0; background:linear-gradient(180deg, #071018, #0b1220 40%); color:var(--text);}
+    header{position:sticky; top:0; backdrop-filter:saturate(150%) blur(8px); background:rgba(8,16,34,.85); border-bottom:1px solid rgba(255,255,255,.03); z-index:5}
+    nav{display:flex; gap:16px; align-items:center; padding:12px 20px; flex-wrap:wrap}
+    nav a{color:var(--muted); text-decoration:none; padding:8px 12px; border-radius:10px; background:transparent; border:1px solid transparent}
+    nav a:hover{color:var(--text); border-color:#25343f; background:#071826}
+    .container{max-width:1100px; margin:28px auto; padding:0 18px}
+    .grid{display:grid; grid-template-columns: 1.1fr .9fr; gap:20px}
+    @media (max-width: 980px){ .grid{grid-template-columns: 1fr} }
+    .card{background:var(--card); border:1px solid rgba(255,255,255,.03); border-radius:14px; padding:18px; box-shadow:0 8px 30px rgba(0,0,0,.45)}
+    h1{font-size:clamp(28px, 3.4vw, 40px); margin:.2em 0 .4em; line-height:1.05}
+    h2{font-size:clamp(20px, 2.4vw, 28px); margin:0 0 .6em}
+    h3{font-size:clamp(16px, 2vw, 20px); margin:1em 0 .4em}
+    p, li{color:var(--text); opacity:.95}
+    .muted{color:var(--muted)}
+    .chips{display:flex; gap:8px; flex-wrap:wrap}
+    .chip{background:var(--chip); color:var(--good); border:1px solid rgba(255,255,255,.02); padding:6px 10px; border-radius:999px; font-size:13px}
+    table{width:100%; border-collapse:collapse; font-size:14px}
+    th, td{padding:12px 10px; border-bottom:1px solid rgba(255,255,255,.03); text-align:left; vertical-align:top}
+    th{color:#cfd8e6; font-weight:600}
+    .notice{background:#071826; border:1px solid #203343; border-radius:12px; padding:10px 12px; color:#cfe7ff;}
+    .ok{color:var(--good); font-weight:600}
+    .k-card{display:grid; grid-template-columns: 82px 1fr; gap:14px; align-items:center}
+    .k-card img{width:82px; height:82px; border-radius:12px; object-fit:cover; border:1px solid rgba(255,255,255,.03)}
+    a{color:var(--accent)}
+    .footer{margin:28px 0 60px; color:var(--muted); font-size:13px}
+    .nav-title{font-weight:700; color:var(--text); margin-right:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="nav-title">Citlali — Panduan Fanmade</div>
+      <a href="#ringkas">Ringkasan</a>
+      <a href="#profil">Profil</a>
+      <a href="#talent">Talent</a>
+      <a href="#konstelasi">Konstelasi</a>
+      <a href="#ascend">Ascend & Material</a>
+      <a href="#build">Build</a>
+      <a href="#sumber">Sumber</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="ringkas" class="grid">
+      <div class="card">
+        <h1>Citlali <span class="muted">(Hydro • Catalyst • 5★) — Fanmade</span></h1>
+        <div class="chips" style="margin-bottom:12px">
+          <div class="chip">Peran: Support / Sub-DPS Hydro</div>
+          <div class="chip">Natlan • Mystic Healer</div>
+          <div class="chip ok">Tier: A–S (Fan tier, tergantung komposisi)</div>
+        </div>
+        <p class="muted">Citlali (fanmade) adalah karakter Hydro catalyst dengan kemampuan penyembuhan berskala & pengendalian medan air. Mekanik utamanya berpusat pada <em>Lunar Wells</em>—sigil air yang memberikan regen atau memperkuat reaksi Hydro ketika berinteraksi.</p>
+        <div style="margin-top:12px" class="notice">
+          <strong>Tip singkat:</strong> pasang Lunar Wells di lokasi aman, sinkronkan dengan reaksi Cryo/Electro untuk damage maksimal sambil memberi sustain tim.
+        </div>
+      </div>
+
+      <aside class="card">
+        <div class="k-card">
+          <img alt="Citlali icon (fanmade)" src="https://via.placeholder.com/82x82.png?text=C"/>
+          <div>
+            <div><strong>Ulang tahun</strong>: 3 November (fanmade)</div>
+            <div><strong>Afiliasi</strong>: Natlan, Circle of Tides (fanmade)</div>
+            <div><strong>Konstelasi</strong>: Lumen Stellaris (fanmade)</div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:16px">Stat Prioritas</h3>
+        <ul>
+          <li><strong>Sands:</strong> EM (Elemental Mastery) atau ATK% (bergantung peran)</li>
+          <li><strong>Goblet:</strong> Hydro DMG% atau Healing Bonus (support-heal)</li>
+          <li><strong>Circlet:</strong> Healing Bonus / EM / CRIT (jika build DPS)</li>
+          <li class="muted">Substat: EM &gt; ER &gt; HP (jika heal-scaling)</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="profil" class="card" style="margin-top:18px">
+      <h2>Profil (fanmade)</h2>
+      <table>
+        <tr><th>Nama</th><td>Citlali</td></tr>
+        <tr><th>Elemen</th><td>Hydro</td></tr>
+        <tr><th>Senjata</th><td>Catalyst</td></tr>
+        <tr><th>Rarity</th><td>5★ (fanmade)</td></tr>
+        <tr><th>Ulang Tahun</th><td>3 November (fanmade)</td></tr>
+        <tr><th>Afiliasi</th><td>Natlan, Circle of Tides (fanmade)</td></tr>
+        <tr><th>Konstelasi</th><td>Lumen Stellaris (fanmade)</td></tr>
+      </table>
+    </section>
+
+    <section id="talent" class="card" style="margin-top:18px">
+      <h2>Talent (fanmade — detail)</h2>
+
+      <h3>Normal Attack — <em>Tidal Whisper</em></h3>
+      <ul>
+        <li><strong>NA:</strong> Serangkaian serangan katalis kecil yang memancarkan percikan Hydro; bisa menghasilkan sedikit Hydro applicator.</li>
+        <li><strong>Charged Attack:</strong> Mengumpulkan energi air lalu melepaskan gelombang Hydro yang menimbulkan AoE kecil dan mengisi Lunar Wells.</li>
+        <li><strong>Plunging:</strong> Dampak saat mendarat menghasilkan gelombang kecil yang memberi Hydro DMG area.</li>
+      </ul>
+
+      <h3>Elemental Skill — <em>Moonlit Well</em></h3>
+      <p>Citlali memanggil satu atau beberapa <strong>Lunar Wells</strong> (sigil air) pada area target. Lunar Wells: <em>(1)</em> memberi heal kecil per detik untuk ally di area, <em>(2)</em> memperkuat Hydro DMG/EM saat dipicu, dan <em>(3)</em> ketika dihancurkan atau dipicu oleh reaksi, melepaskan gelombang Hydro DMG yang skala tergantung stack/EM.</p>
+      <p class="muted">Skill bisa di-tap untuk memunculkan 1 well, atau hold untuk menempatkan 2–3 well pada radius lebih besar (menghabiskan lebih banyak cooldown/resource).</p>
+
+      <h3>Elemental Burst — <em>Luminous Ocean</em></h3>
+      <p>Citlali melepaskan energi laut yang mengisi ulang Lunar Wells, memulihkan HP tim, dan memicu ledakan Hydro besar. Selama durasi burst, efek healing dan Hydro DMG dari wells meningkat signifikan.</p>
+      <p class="muted">Burst cocok untuk rotasi yang mengutamakan sustain + reaksi (bloom/cryo-frozen comps).</p>
+
+      <h3>Passive Talents (fanmade)</h3>
+      <ul>
+        <li><strong>Starwater's Grace:</strong> Saat Lunar Well aktif, CRIT Rate ally kecil naik (stackable hingga batas tertentu).</li>
+        <li><strong>Moon's Embrace:</strong> Meningkatkan efektivitas healing Citlali sebesar x% ketika HP target di bawah 70%.</li>
+        <li><strong>Navigator of Tides:</strong> Mengurangi waktu cooldown untuk menempatkan Lunar Well saat berinteraksi dengan objek air (QoL).</li>
+      </ul>
+    </section>
+
+    <section id="konstelasi" class="card" style="margin-top:18px">
+      <h2>Konstelasi — Lumen Stellaris (fanmade)</h2>
+      <ol>
+        <li><strong>C1 — Small Starfall:</strong> Lunar Wells memberikan +10% healing saat dipasang dan meningkatkan Hydro applicator chance.</li>
+        <li><strong>C2 — Lunar Reflection:</strong> Burst memberikan tambahan shield ringan untuk tim selama 6 detik.</li>
+        <li><strong>C3 — Bright Tide:</strong> Menaikkan level Skill +3.</li>
+        <li><strong>C4 — Ocean's Mirror:</strong> Setiap 3 Lunar Well yang aktif meningkatkan Hydro DMG party sebesar 12% selama 8 detik.</li>
+        <li><strong>C5 — Celestial Bloom:</strong> Menaikkan level Burst +3.</li>
+        <li><strong>C6 — Full Moon Ascension:</strong> Saat Burst aktif, semua Lunar Wells berubah menjadi "Stellar Wells" — meningkatkan heal & Hydro DMG sangat besar serta memulihkan ER kecil untuk party.</li>
+      </ol>
+      <p class="muted">Semua efek di atas adalah fanmade dan angka dapat disesuaikan saat rilis resmi.</p>
+    </section>
+
+    <section id="ascend" class="card" style="margin-top:18px">
+      <h2>Ascend & Material (fanmade)</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div class="card" style="padding:12px">
+          <h3>Material Ascension (perkiraan)</h3>
+          <ul>
+            <li><strong>Varunada Lazurite</strong> (Sliver → Gemstone) — Hydro gem set</li>
+            <li><strong>Luminous Starflower</strong> ×168 (local specialty — fanmade, Natlan)</li>
+            <li><strong>Tidebound Core</strong> ×46 (boss drop fanmade)</li>
+            <li><strong>Winged Tide Feather / Waveheart</strong> — enemy drops (analog insignia) ×(18/30/36)</li>
+            <li>Mora total: ~3.5M (perkiraan untuk karakter + talenta)</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:12px">
+          <h3>Material Talent</h3>
+          <ul>
+            <li><strong>Teachings / Guide / Philosophies of Providence</strong> ×(9/63/114) — set analog fanmade</li>
+            <li><strong>Enemy Insignia</strong> ×(18/66/93)</li>
+            <li><strong>Weekly Boss drop</strong> ×18 (boss fanmade)</li>
+            <li><strong>Crown of Insight</strong> ×1 (opsional)</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:8px">Catatan: nama item lokal & boss adalah fanmade untuk menyesuaikan lore Natlan/Citlali.</p>
+    </section>
+
+    <section id="build" class="card" style="margin-top:18px">
+      <h2>Build — Artefak & Senjata (fanmade rekomendasi)</h2>
+
+      <h3>Rekomendasi Artefak</h3>
+      <table>
+        <thead><tr><th>Set</th><th>Alasan</th><th>Catatan</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Ocean-Hued Clam (4pc)</strong></td>
+            <td>Memberi healing & efek burst-heal sinergis dengan Lunar Wells.</td>
+            <td>Ideal jika Citlali berperan sebagai healer/support.</td>
+          </tr>
+          <tr>
+            <td><strong>Heart of Depth (4pc)</strong></td>
+            <td>Meningkatkan Hydro DMG & normal/charged damage (jika build DPS).</td>
+            <td>Alternatif bila ingin sub-DPS lebih ofensif.</td>
+          </tr>
+          <tr>
+            <td><strong>2p EM + 2p Hydro DMG</strong></td>
+            <td>Solusi F2P / hybrid.</td>
+            <td>Untuk pemain yang belum farm set lengkap.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Main Stat & Substat</h3>
+      <ul>
+        <li>Sands: <strong>EM</strong> (atau ATK% jika DPS)</li>
+        <li>Goblet: <strong>Hydro DMG%</strong> atau <strong>Healing Bonus</strong></li>
+        <li>Circlet: <strong>Healing Bonus</strong> atau <strong>EM</strong> / CRIT jika DPS</li>
+        <li>Substat prioritas: EM &gt; ER &gt; HP (untuk healing-scaling)</li>
+      </ul>
+
+      <h3 style="margin-top:12px">Rekomendasi Senjata</h3>
+      <table>
+        <thead><tr><th>Senjata</th><th>Rarity</th><th>Stat Utama (contoh)</th><th>Catatan</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Skyward Atlas</strong></td>
+            <td>5★</td>
+            <td>EM / Bonus DMG</td>
+            <td>Baik untuk Hydro DMG & boost overall.</td>
+          </tr>
+          <tr>
+            <td><strong>Lost Prayer to the Sacred Winds</strong></td>
+            <td>5★</td>
+            <td>ER & DPS oriented</td>
+            <td>Alternatif untuk DPS-hybrid Citlali.</td>
+          </tr>
+          <tr>
+            <td><strong>Memory of Dust (Catalyst analog)</strong></td>
+            <td>5★ (fanmade)</td>
+            <td>ATK% / Shielding synergy</td>
+            <td>Jika butuh durability.</td>
+          </tr>
+          <tr>
+            <td><strong>Prototype Amber</strong></td>
+            <td>4★</td>
+            <td>F2P, Elemental DMG boost</td>
+            <td>Solusi early.</td>
+          </tr>
+          <tr>
+            <td><strong>Fleuve Cendre</strong></td>
+            <td>4★ (fanmade)</td>
+            <td>EM / Hydro bonus</td>
+            <td>Alternatif regional fanmade.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3 style="margin-top:12px">Contoh Tim</h3>
+      <ul>
+        <li><strong>Sustain / Freeze team:</strong> Citlali • Diona • Eula • Sucrose (atau Kazuha)</li>
+        <li><strong>Bloom / Dendro comp:</strong> Citlali • Collei / Tighnari • Dendro catalyst • Anemo buffer</li>
+        <li><strong>Hydro off-field:</strong> Citlali • Xingqiu • Kazuha • Bennett</li>
+      </ul>
+    </section>
+
+    <section id="sumber" class="card" style="margin-top:18px">
+      <h2>Sumber & Catatan</h2>
+      <ul>
+        <li>Semua data bersifat fanmade / leak-inspired — bukan informasi resmi.</li>
+        <li>Gunakan Fandom / Game8 / KQM untuk data resmi setelah rilis.</li>
+      </ul>
+      <p class="muted">Terakhir diperbarui: 31 Agustus 2025 (fanmade).</p>
+    </section>
+
+    <div class="footer">Dibuat untuk referensi & hiburan. Fanmade content — bukan materi resmi HoYoverse.</div>
+  </main>
+</body>
+</html>
